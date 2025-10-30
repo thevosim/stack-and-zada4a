@@ -13,5 +13,4 @@ target_include_directories(ProjectIncludes INTERFACE
 
 add_subdirectory(gtest)
 add_subdirectory(include)
-add_subdirectory(src)
 add_subdirectory(test)

@@ -8,7 +8,6 @@ target_link_libraries(run_tests
     PRIVATE
     gtest_lib
     ProjectIncludes
-    ProjectSrc
 )
 
 include(GoogleTest)
